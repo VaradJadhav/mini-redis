@@ -1,0 +1,17 @@
+# Build output
+mini-redis
+*.o
+*.a
+
+# AOF data (optional - remove to persist in repo)
+mini-redis.aof
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
